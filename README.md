@@ -1,9 +1,9 @@
 
-## Hey, I'm bilal achour morhli!
+## Hola, soy bilal achour morhli!
 
 [![Linkedin Badge](https://img.shields.io/badge/-C%C3%A9sar%20Álvarez%20Llaneza-blue?style=social&logo=Linkedin&logoColor=blue&link=https://www.linkedin.com/in/cesaralvarezllaneza/)](https://www.linkedin.com/in/cesaralvarezllaneza/)
-[![Gmail Badge](https://img.shields.io/badge/-cesaralvrzll-c14438?style=social&logo=Gmail&logoColor=red&link=mailto:cesaralvrzll@gmail.com)](mailto:cesaralvrzll@gmail.com)
-[![GitHub followers](https://img.shields.io/github/followers/cesaralvrz?label=Follow&style=social)](https://github.com/cesaralvrz) 
+[![Gmail Badge](https://img.shields.io/badge/-bilalachourmorhli-hub-c14438?style=social&logo=Gmail&logoColor=red&link=mailto:bilalachourmorhli@gmail.com)](mailto:bilalachourmorhli@gmail.com)
+[![GitHub followers](https://img.shields.io/github/followers/bilalachourmorhli-hub?label=Follow&style=social)](https://github.com/bilalachourmorhli-hub) 
 
 * I am a Frontend Developer from [Cáceres, Spain] 🇪🇸
 * Techstack: `.js`, `.vue`, `.jsx`, `.ts`, `.css`, `.py` 
